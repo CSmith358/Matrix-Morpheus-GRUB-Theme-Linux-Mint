@@ -79,5 +79,5 @@ I would recommend you remove the extra menu entries from the grub config if you 
 
 ## Credits
 
-Original theme by [Priyank-Adhav](https://github.com/Priyank-Adhav/Matrix-Morpheus-GRUB-Theme).
-Made with AI Assistance
+- Original theme by [Priyank-Adhav](https://github.com/Priyank-Adhav/Matrix-Morpheus-GRUB-Theme)
+- Made with AI Assistance
