@@ -31,7 +31,7 @@ The preview above shows both.
 1. Clone the repo
 
 ```shell
-git clone https://github.com/YOUR-USERNAME/Matrix-Morpheus-GRUB-Theme-Linux-Mint
+git clone https://github.com/CSmith358/Matrix-Morpheus-GRUB-Theme-Linux-Mint
 ```
 
 2. Go into the folder 
