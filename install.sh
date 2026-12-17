@@ -1,7 +1,7 @@
 #!/bin/bash
 # ===============================================================
 # Matrix Morpheus GRUB Theme Installer
-# Repository: https://github.com/Priyank-Adhav/Matrix-GRUB-Theme
+# Repository: https://github.com/CSmith358/Matrix-Morpheus-GRUB-Theme-Linux-Mint
 # ===============================================================
 
 set -e
