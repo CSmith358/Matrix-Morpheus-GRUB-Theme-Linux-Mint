@@ -27,14 +27,21 @@ fi
 echo "Checking for theme directory..."
 mkdir -p "$THEME_DIR"
 
-# Copy theme files 
+# Copy theme files
 echo "Installing theme..."
 cp -r "$THEME_NAME" "$THEME_DIR/" || {
     echo "Failed to copy theme files."
     exit 1
 }
 
-# Configure GRUB to use the new theme 
+# Apply red icon set if requested
+VARIANT="${1:-green}"
+if [ "$VARIANT" = "red" ]; then
+    echo "Applying red icon set..."
+    cp extras/mint-red/*.png "$THEME_DIR/$THEME_NAME/icons/"
+fi
+
+# Configure GRUB to use the new theme
 echo "Updating GRUB configuration..."
 if grep -q '^GRUB_THEME=' "$GRUB_CFG"; then
     sed -i "s|^GRUB_THEME=.*|GRUB_THEME=\"${THEME_DIR}/${THEME_NAME}/theme.txt\"|" "$GRUB_CFG"
